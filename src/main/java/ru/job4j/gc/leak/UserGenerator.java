@@ -32,7 +32,6 @@ public class UserGenerator implements Generate {
         }
     }
 
-
     @Override
     public void generate() {
         users.clear();

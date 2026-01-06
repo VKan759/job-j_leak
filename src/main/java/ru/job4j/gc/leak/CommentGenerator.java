@@ -25,7 +25,6 @@ public class CommentGenerator implements Generate {
         }
     }
 
-
     public List<Comment> getComments() {
         return comments;
     }
